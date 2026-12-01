@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "@actions/core": "3.0.1",
-    "cerbos-actions-common": "github:cerbos/cerbos-actions-common#0.0.38",
+    "cerbos-actions-common": "github:cerbos/cerbos-actions-common#0.0.39",
     "https-proxy-agent": "9.1.0",
     "octokit": "5.0.5"
   },
@@ -35,7 +35,7 @@
     "@rollup/plugin-commonjs": "29.0.3",
     "@rollup/plugin-node-resolve": "16.0.3",
     "@rollup/plugin-typescript": "12.3.1",
-    "@types/node": "26.6.10",
+    "@types/node": "26.6.11",
     "glob-bin": "1.1.0",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.86.0",
